@@ -1,0 +1,4 @@
+/* Main container for the NavBar */
+.navbarContainer {
+  display: flex;
+}

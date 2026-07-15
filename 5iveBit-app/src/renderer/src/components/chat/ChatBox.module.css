@@ -1,0 +1,227 @@
+/* Main container for the ChatBox */
+.chatBoxContainer {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  flex: 80;
+}
+
+/* Chat history box */
+.chatBoxContainer .chatHistory {
+  height: 90%;
+  border-radius: 20px;
+  background-color: #1c0d2c;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Container for scrollable chat content */
+.chatBoxContainer .chatHistoryContent {
+  overflow-y: auto;
+  height: 100%;
+  border-radius: 20px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+/* User messages styling */
+.chatBoxContainer .userMessage {
+  align-self: flex-end;
+  margin: 2% 5% 2% auto;
+  width: 50%;
+  padding: 10px;
+  word-wrap: break-word;
+  background-color: #4b3069;
+  border-radius: 10px;
+  color: #e0e0e0;
+}
+
+/* Bot messages styling with copy button */
+.chatBoxContainer .botMessage {
+  align-self: flex-start;
+  margin: 2% auto 2% 5%;
+  width: 50%;
+  padding: 10px;
+  word-wrap: break-word;
+  background-color: #3a1f4f;
+  border-radius: 10px;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* Copy button size adjustment */
+.copyButton {
+  padding: 4px !important;
+  min-width: 0 !important;
+}
+
+/* Copy icon styling and opacity */
+.copyIcon {
+  font-size: 1rem !important;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Copy icon hover effect */
+.copyIcon:hover {
+  color: white;
+}
+
+/* Chat input textarea styling */
+.chatBoxContainer .textarea {
+  background-color: #1c0d2c;
+  border: solid 1px #1c0d2c;
+  border-radius: 10px;
+  color: white;
+  width: 100%;
+}
+
+/* Action buttons styling */
+.chatBoxContainer .iconButton {
+  color: white;
+}
+
+/* Generic white icon style */
+.iconWhite {
+  color: white;
+  margin-left: 1rem;
+}
+
+/* Custom snackbar notification styling */
+.snackbar {
+  & :global(.MuiSnackbarContent-root) {
+    background-color: #1c0d2c;
+    color: white;
+  }
+}
+
+/* Animation class for thinking/loading state */
+.thinking {
+  display: inline-block;
+  animation: glow 0.25s ease-in-out infinite alternate;
+}
+
+/* Keyframe animation for thinking effect */
+@keyframes glow {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*File remove styles*/
+.filesPreviewContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px;
+  width: 100%;
+  border-radius: 15px;
+}
+
+.filePreview {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  padding: 4px 8px;
+  gap: 4px;
+  max-width: fit-content;
+  border-radius: 6px solid transparent;
+}
+
+.filePreview:hover {
+  box-shadow: 0 0 0 2px rgba(92, 6, 6, 0.3);
+  border-color: #be0e0e;
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
+
+.fileName {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.removeFileButton {
+  padding: 2px !important;
+  margin-left: 4px;
+}
+
+.removeFileButton:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.cancelIcon {
+  font-size: 18px;
+}
+
+.cancelIcon:hover {
+  color: #be0e0e;
+}
+
+/* File Upload Button Styles */
+.fileInput {
+  display: none;
+}
+
+.attachFileIcon {
+  cursor: pointer;
+  color: #ffffff;
+  margin-top: 4px;
+}
+
+.messageActions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.actionButton {
+  padding: 4px !important;
+  min-width: 0 !important;
+}
+
+.actionIcon {
+  font-size: 1rem !important;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.actionIcon:hover {
+  color: white;
+}
+
+/* PDF banner styling */
+.pdfBanner {
+  display: flex;
+  justify-content: left;
+  margin: 0 auto 2% 5%;
+  color: #e0e0e0;
+  background-color: #35224b;
+  border-radius: 10px;
+  width: fit-content;
+  padding: 0 10px;
+}
+
+.pdfButton {
+  text-transform: none !important;
+}
+
+.pdfButton:hover {
+  background-color: #4b3069;
+}

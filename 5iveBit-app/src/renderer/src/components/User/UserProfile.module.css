@@ -1,0 +1,105 @@
+.container {
+  max-width: 80%;
+  margin: 5%;
+  padding: 10%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background-color: #110420 !important;
+
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+}
+
+.container:hover {
+  background: white;
+}
+
+.title,
+.passwordTitle {
+  color: white;
+}
+
+/* --- Fix Text & Border Color --- */
+.textField .MuiInputBase-input {
+  color: white !important;
+}
+
+.textField .MuiOutlinedInput-root {
+  border: 2px solid white !important;
+}
+
+.textField label {
+  color: white !important;
+}
+
+.buttonGroup {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.button {
+  border-radius: 5px !important;
+  padding: 15px;
+  /* background-color: #1c0d2c !important; */
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.button:hover {
+  transition: background-color 0.3s ease !important;
+  background-color: #0c0118 !important;
+}
+
+.logoutDeleteButtonsContainer {
+  display: flex;
+  justify-content: space-between !important;
+  width: 80%;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+.logOutButton {
+  width: 30%;
+  height: 50px;
+  border-radius: 5px !important;
+  color: white;
+  padding: 10px;
+  background-color: purple;
+  transition: background-color 0.3s ease;
+  animation: float 3s ease-in-out infinite;
+}
+
+.deleteAccountButton {
+  width: 30%;
+  height: 50px;
+  border-radius: 5px !important;
+  color: white;
+  padding: 10px;
+  background-color: rgb(194, 36, 36) !important;
+  transition: background-color 0.3s ease;
+  animation: float 3s ease-in-out infinite;
+}
+
+.deleteAccountButton:hover {
+  transition: background-color 0.3s ease !important;
+  background-color: #a31a1a !important;
+}
+
+/* Keyframe animation for floating effect
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+} */
